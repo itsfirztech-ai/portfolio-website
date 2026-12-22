@@ -1,0 +1,10 @@
+﻿DEMONSTRATION DATA - FICTIONAL. NOT CLIENT RESULTS.
+Technical & on-page SEO audit
+
+Finding,Sample evidence,Priority,Recommended action
+Product titles duplicated,6 of 24 sample URLs,High,Write unique titles using product and category context.
+Important category not indexed,1 sample URL marked excluded,High,"Inspect URL, canonical and crawl directives; resolve verified cause."
+Orphaned category pages,3 pages absent from internal navigation,High,Add contextual links from relevant collections and navigation.
+Large product hero image,Illustrative 1.8 MB asset,Medium,Compress and resize for display; verify real performance.
+Broken internal link,2 sample destinations marked 404,Medium,Fix links to the appropriate existing pages.
+Missing image descriptions,8 example product images,Low,Write useful alt text for meaningful product images.
